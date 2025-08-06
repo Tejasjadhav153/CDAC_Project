@@ -26,33 +26,45 @@ public class ModelController {
     @Autowired
     private SegmentService segmentService;
 
+    // ✅ Get all models
     @GetMapping
     public List<Model> getAllModels() {
         return modelService.getAllModels();
     }
 
+    // ✅ Get model by ID
+    @GetMapping("/{id}")
+    public Model getModelById(@PathVariable int id) {
+        return modelService.getModelById(id);
+    }
+
+    // ✅ Add new model
     @PostMapping
     public Model addModel(@RequestBody Model model) {
         return modelService.createModel(model);
     }
 
+    // ✅ Get by manufacturer ID
     @GetMapping("/manufacturer/{id}")
     public List<Model> getByManufacturer(@PathVariable int id) {
         Manufacturer manufacturer = manufacturerService.getManufacturerById(id);
         return modelService.getModelsByManufacturer(manufacturer);
     }
 
+    // ✅ Get by segment ID
     @GetMapping("/segment/{id}")
     public List<Model> getBySegment(@PathVariable int id) {
         Segment segment = segmentService.getSegmentById(id);
         return modelService.getModelsBySegment(segment);
     }
 
+    // ✅ Get by name
     @GetMapping("/name/{name}")
     public Model getByName(@PathVariable String name) {
         return modelService.getModelByName(name);
     }
 
+    // ✅ Get by manufacturer & segment
     @GetMapping("/manufacturer-segment")
     public List<Model> getByManufacturerAndSegment(
         @RequestParam int manufacturerId,
@@ -61,8 +73,9 @@ public class ModelController {
         Manufacturer manufacturer = manufacturerService.getManufacturerById(manufacturerId);
         Segment segment = segmentService.getSegmentById(segmentId);
         return modelService.getModelsByManufacturerAndSegment(manufacturer, segment);
-    } 
+    }
 
+    // ✅ Get by price range
     @GetMapping("/price-range")
     public List<Model> getByPriceRange(
         @RequestParam BigDecimal min,
@@ -71,11 +84,13 @@ public class ModelController {
         return modelService.getModelsByPriceRange(min, max);
     }
 
+    // ✅ Get models with minimum quantity
     @GetMapping("/min-qty")
     public List<Model> getByMinQty(@RequestParam int qty) {
         return modelService.getModelsWithMinQty(qty);
     }
 
+    // ✅ Search by model name keyword
     @GetMapping("/search")
     public List<Model> searchByName(@RequestParam String keyword) {
         return modelService.searchModelsByName(keyword);

@@ -1,0 +1,26 @@
+package com.example.controllers;
+
+import com.example.dto.UserRegistrationDTO;
+import com.example.entities.User;
+import com.example.services.UserService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/auth")
+public class AuthController {
+
+    @Autowired
+    private UserService userService;
+
+    @PostMapping("/register")
+    public ResponseEntity<?> register(@RequestBody UserRegistrationDTO dto) {
+        try {
+            User savedUser = userService.registerUser(dto);
+            return ResponseEntity.ok("User registered with ID: " + savedUser.getUserId());
+        } catch (Exception e) {
+            return ResponseEntity.status(500).body("Registration failed: " + e.getMessage());
+        }
+    }
+}

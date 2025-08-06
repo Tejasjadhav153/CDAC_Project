@@ -1,0 +1,45 @@
+package com.example.util;
+
+import io.jsonwebtoken.Claims;
+import io.jsonwebtoken.Jws;
+import io.jsonwebtoken.Jwts;
+import io.jsonwebtoken.SignatureAlgorithm;
+import io.jsonwebtoken.security.Keys;
+
+import java.nio.charset.StandardCharsets;
+import java.security.Key;
+import java.util.Date;
+
+public class JwtUtil {
+
+    // Must be >= 32 bytes for HS256. Move to env/properties in real apps.
+    private static final String SECRET = "change-this-to-a-very-long-32byte-secret-key!!";
+    private static final Key KEY = Keys.hmacShaKeyFor(SECRET.getBytes(StandardCharsets.UTF_8));
+
+    private static final long EXPIRATION_TIME_MS = 24 * 60 * 60 * 1000L; // 1 day
+
+    public static String generateToken(String username) {
+        long now = System.currentTimeMillis();
+        return Jwts.builder()
+                .setSubject(username)
+                .setIssuedAt(new Date(now))
+                .setExpiration(new Date(now + EXPIRATION_TIME_MS))
+                .signWith(KEY, SignatureAlgorithm.HS256)
+                .compact();
+    }
+
+    public static String extractUsername(String token) {
+        return parse(token).getBody().getSubject();
+    }
+
+    public static boolean isTokenExpired(String token) {
+        return parse(token).getBody().getExpiration().before(new Date());
+    }
+
+    private static Jws<Claims> parse(String token) {
+        return Jwts.parserBuilder()
+                .setSigningKey(KEY)
+                .build()
+                .parseClaimsJws(token);
+    }
+}

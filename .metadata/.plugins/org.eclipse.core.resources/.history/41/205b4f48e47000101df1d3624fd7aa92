@@ -1,0 +1,124 @@
+package com.example.entities;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "user_master")
+public class User {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private int userId;
+
+    @Column(nullable = false, unique = true)
+    private String email;
+
+    @Column(nullable = false)
+    private String password;
+
+    // Additional fields
+    @Column(nullable = true)
+    private String companyName;
+
+    @Column(nullable = true)
+    private String addressLine1;
+
+    @Column(nullable = true)
+    private String addressLine2;
+
+    @Column(nullable = true)
+    private String city;
+
+    @Column(nullable = true)
+    private String state;
+
+    @Column(nullable = true)
+    private String pin;
+
+    @Column(nullable = true)
+    private String telephone;
+
+    @Column(nullable = true)
+    private String fax;
+
+    @Column(nullable = true)
+    private String holdingType;
+
+    @Column(nullable = true)
+    private String authorizedPerson;
+
+    @Column(nullable = true)
+    private String designation;
+
+    @Column(nullable = true)
+    private String authTelephone;
+
+    @Column(nullable = true)
+    private String authCell;
+
+    @Column(nullable = true)
+    private String stNumber;
+
+    @Column(nullable = true)
+    private String vatNumber;
+
+    @Column(nullable = true)
+    private String panNumber;
+
+    // Getters & Setters
+    public int getUserId() { return userId; }
+    public void setUserId(int userId) { this.userId = userId; }
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+
+    public String getPassword() { return password; }
+    public void setPassword(String password) { this.password = password; }
+
+    public String getCompanyName() { return companyName; }
+    public void setCompanyName(String companyName) { this.companyName = companyName; }
+
+    public String getAddressLine1() { return addressLine1; }
+    public void setAddressLine1(String addressLine1) { this.addressLine1 = addressLine1; }
+
+    public String getAddressLine2() { return addressLine2; }
+    public void setAddressLine2(String addressLine2) { this.addressLine2 = addressLine2; }
+
+    public String getCity() { return city; }
+    public void setCity(String city) { this.city = city; }
+
+    public String getState() { return state; }
+    public void setState(String state) { this.state = state; }
+
+    public String getPin() { return pin; }
+    public void setPin(String pin) { this.pin = pin; }
+
+    public String getTelephone() { return telephone; }
+    public void setTelephone(String telephone) { this.telephone = telephone; }
+
+    public String getFax() { return fax; }
+    public void setFax(String fax) { this.fax = fax; }
+
+    public String getHoldingType() { return holdingType; }
+    public void setHoldingType(String holdingType) { this.holdingType = holdingType; }
+
+    public String getAuthorizedPerson() { return authorizedPerson; }
+    public void setAuthorizedPerson(String authorizedPerson) { this.authorizedPerson = authorizedPerson; }
+
+    public String getDesignation() { return designation; }
+    public void setDesignation(String designation) { this.designation = designation; }
+
+    public String getAuthTelephone() { return authTelephone; }
+    public void setAuthTelephone(String authTelephone) { this.authTelephone = authTelephone; }
+
+    public String getAuthCell() { return authCell; }
+    public void setAuthCell(String authCell) { this.authCell = authCell; }
+
+    public String getStNumber() { return stNumber; }
+    public void setStNumber(String stNumber) { this.stNumber = stNumber; }
+
+    public String getVatNumber() { return vatNumber; }
+    public void setVatNumber(String vatNumber) { this.vatNumber = vatNumber; }
+
+    public String getPanNumber() { return panNumber; }
+    public void setPanNumber(String panNumber) { this.panNumber = panNumber; }
+}
