@@ -1,0 +1,193 @@
+/* main container */
+.configure-container {
+  min-height: 80vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: linear-gradient(rgba(255,255,255,0.0), rgba(255,255,255,0.5)), url('/images/w1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  padding: 3rem;
+  padding-top: 6rem;
+}
+
+/* error message */
+.error-message {
+  padding: 2rem;
+  color: red;
+}
+
+/* heading */
+.configure-heading {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+/* card */
+.configure-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: rgba(255,255,255,0.9);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 1100px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  color: #333;
+}
+
+/* centered text */
+.centered-text {
+  text-align: center;
+}
+
+/* subheading */
+.subheading {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+/* type button container */
+.type-button-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* type button */
+.type-button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #2a5298;
+  color: #fff;
+}
+.type-button.active {
+  background-color: #fff;
+  color: #2a5298;
+}
+
+/* component block */
+.component-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* component name */
+.component-name {
+  flex: 1;
+  margin-right: 1rem;
+  font-size: 1rem;
+}
+
+/* alternate block */
+.alternate-block {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* select container */
+.select-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* select */
+.alternate-select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  font-size: 1rem;
+  color: #333;
+  background-color: #f0f8ff;
+}
+.alternate-select:focus {
+  border-color: #2a5298;
+}
+
+/* add button */
+.add-button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #2a5298;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+.add-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* selected alt display */
+.selected-alt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0.6rem;
+  background-color: #e9f5ff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* remove button */
+.remove-button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #b33;
+  color: #fff;
+  font-weight: bold;
+  margin-left: 1rem;
+  cursor: pointer;
+}
+
+/* footer buttons */
+.footer-buttons {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* confirm button */
+.confirm-button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* cancel button */
+.cancel-button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #dc3545;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,94 @@
+/* -------------------- Container -------------------- */
+.signin-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  padding-top: 7rem; /* Prevent header overlap */
+  padding-bottom: 2rem;
+}
+
+/* -------------------- Title -------------------- */
+.signin-title {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* -------------------- Sign In Form -------------------- */
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+  color: #333;
+}
+
+/* -------------------- Input Fields -------------------- */
+.signin-input {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* -------------------- Buttons -------------------- */
+.signin-button {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  background-color: #2a5298;
+  color: #fff;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.signin-button:hover {
+  background-color: #1e3c72;
+}
+
+.signin-button.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* -------------------- Logged In State Box -------------------- */
+.signin-loggedin-box {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #333;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* Actions inside logged in box */
+.signin-loggedin-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Sign Out button (red color) */
+.signout-button {
+  background-color: #d9534f;
+}
+
+.signout-button:hover {
+  background-color: #c9302c;
+}

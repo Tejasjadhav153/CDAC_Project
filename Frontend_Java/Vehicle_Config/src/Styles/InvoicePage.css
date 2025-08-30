@@ -1,0 +1,65 @@
+/* Invoice Heading */
+.invoice-heading {
+  color: black;   /* Change heading text color to black */
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* Page wrapper for full height layout */
+.page {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  background-color: #e9ecef;
+  min-height: 100vh;
+}
+
+/* Card holding invoice details */
+.invoice-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid #000000ff;
+  color: #212529;
+}
+
+/* Error message style */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Button group wrapper */
+.button-container {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+/* Common button style */
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Cancel button */
+.btn.cancel {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Confirm button */
+.btn.confirm {
+  background-color: #28a745;
+  color: #fff;
+}
+
+/* Print button */
+.btn.print {
+  background-color: #007bff;
+  color: #fff;
+}

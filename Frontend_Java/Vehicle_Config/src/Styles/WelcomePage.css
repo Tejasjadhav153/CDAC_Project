@@ -1,0 +1,67 @@
+/* Main container with background */
+.welcome-container {
+  min-height: 90vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(rgba(255,255,255,0.0), rgba(255,255,255,0.3)), url('/images/w1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+}
+
+/* Title heading */
+.welcome-title {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1.5rem;
+}
+
+/* White box holding form */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 500px;
+  color: #333;
+}
+
+/* Inputs & Dropdowns */
+.form-input {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Button */
+.form-button {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  background-color: #2a5298;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-button:hover {
+  background-color: #1e3c72;
+}
+
+/* Access Denied Message */
+.access-denied {
+  text-align: center;
+  margin-top: 5rem;
+}

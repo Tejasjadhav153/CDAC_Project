@@ -1,0 +1,20 @@
+/* ===== Layout Container (Full Page Wrapper) ===== */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full viewport height */
+}
+
+/* ===== Layout Body (Content Wrapper between Header & Footer) ===== */
+.layout-body {
+  display: flex;
+  flex: 1; /* Take up remaining height */
+}
+
+/* ===== Main Content Area ===== */
+.layout-main {
+  flex: 1;
+  padding: 20px;
+  background: #f9f9f9; /* Light background for contrast */
+  overflow-y: auto; /* Scroll if content overflows */
+}
